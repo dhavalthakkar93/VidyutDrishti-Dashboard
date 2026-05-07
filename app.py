@@ -16,7 +16,7 @@ import os
 import sys
 from datetime import datetime, timedelta
 
-ML_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ml")
+ML_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ml")
 sys.path.insert(0, ML_DIR)
 
 MODEL_DIR = os.path.join(ML_DIR, "models")
